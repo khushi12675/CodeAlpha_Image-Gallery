@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Monuments Image Gallery</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1><b>Famous Monuments Gallery</b></h1>
+
+    <!-- Filter Buttons -->
+    <div class="buttons">
+        <button onclick="filterImages('all')">All</button>
+        <button onclick="filterImages('india')">India</button>
+        <button onclick="filterImages('world')">World</button>
+    </div> 
+    <!-- Gallery -->
+     <div class="gallery">
+        <div class="card india">
+            <img src="images/taj.jpg" alt="Taj Mahal" class="gallery-img">
+            <p>Taj Mahal</p>
+        </div>
+
+        <div class="card india">
+            <img src="images/qutub.jpg" alt="Qutub Minar" class="gallery-img">
+            <p>Qutub Minar</p>
+        </div>
+
+        <div class="card india">
+            <img src="images/india_gate.jpg" alt="India Gate" class="gallery-img">
+            <p>India Gate</p>
+        </div>
+
+        <div class="card india">
+            <img src="images/hawa_mahal.jpg" alt="Hawa Mahal" class="gallery-img">
+            <p>Hawa Mahal</p>
+        </div>
+
+        <div class="card india">
+            <img src="images/gateway.jpg" alt="Gateway of India" class="gallery-img">
+            <p>Gateway of India</p>
+        </div>
+
+
+        <div class="card world">
+            <img src="images/eiffel.jpg" alt="Eiffel Tower" class="gallery-img">
+            <p>Eiffel Tower</p>
+        </div>
+
+        <div class="card world">
+            <img src="images/colosseum.jpg" alt="Colosseum" class="gallery-img">
+            <p>Colosseum</p>
+        </div>
+
+        <div class="card world">
+            <img src="images/liberty.jpg" alt="Statue of Liberty" class="gallery-img">
+            <p>Statue of Liberty</p>
+        </div>
+
+        <div class="card world">
+            <img src="images/wall.jpg" alt="Great Wall of China" class="gallery-img">
+            <p>Great Wall of China</p>
+        </div>
+
+        <div class="card world">
+            <img src="images/sydney.jpg" alt="Sydney Opera House" class="gallery-img">
+            <p>Sydney Opera House</p>
+        </div>
+
+
+     </div>
+     
+     <!-- Lightbox -->
+      <div class="lightbox" id="lightbox">
+        <span id="close">&times;</span>
+
+        <button id="prev">&#10094;</button>
+
+        <div class="lightbox-content">
+            <img id="lightbox-img">
+            <p id="caption"></p>
+        </div>
+
+        <button id="next">&#10095;</button>
+      </div>
+
+      <script src="script.js"></script>
+</body>
+</html>
